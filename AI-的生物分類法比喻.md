@@ -1,99 +1,105 @@
-# AI 的生物分類法比喻
+### 1. **界 (Domain)**
+   - **生物分類法**：
+     - 界是生物分類的最高層級，涵蓋所有生物體，如：
+       - 動物界
+       - 植物界
+   - **AI 比喻**：
+     - 人工智慧 (AI) 是最廣泛的概念，包含所有模擬或增強人類智慧的技術：
+       - 應用範圍非常廣泛
+       - 包含多種技術與方法
 
-## 1. 界 (Domain)
+### 2. **門 (Kingdom)**
+   - **生物分類法**：
+     - 門是界下的層級，將生物進一步分類，如：
+       - 動物界下的脊索動物門
+       - 節肢動物門
+   - **AI 比喻**：
+     - 門代表 AI 的主要技術類別，如：
+       - 機器學習 (Machine Learning)
+       - 規則式 AI (Rule-based AI)
+       - 演化計算 (Evolutionary Computation)
+       - 生成式 AI (Generative AI)
+     - 這些類別代表了不同的 AI 實現方法或技術框架
 
-**人工智慧 (Artificial Intelligence, AI)**  
-*解釋：最廣泛的概念，涉及使機器具備模擬人類智慧的能力。*
+### 3. **綱 (Phylum)**
+   - **生物分類法**：
+     - 綱是門下的層級，將生物進一步分類，如：
+       - 哺乳綱
+       - 鳥綱
+   - **AI 比喻**：
+     - 綱代表不同的學習方法或技術框架，如：
+       - 監督式學習 (Supervised Learning)
+       - 非監督式學習 (Unsupervised Learning)
+       - 強化學習 (Reinforcement Learning)
+       - 深度學習 (Deep Learning)
+     - 這些方法和框架在不同的 AI 領域中有著廣泛應用
 
-## 2. 門 (Kingdom)
+### 4. **目 (Class)**
+   - **生物分類法**：
+     - 目是綱下的分類，進一步細分生物特徵，如：
+       - 哺乳綱下的食肉目
+       - 靈長目
+   - **AI 比喻**：
+     - 目代表具體的任務類型，如：
+       - 迴歸 (Regression)
+       - 分類 (Classification)
+       - 群集分析 (Clustering)
+       - 降維 (Dimensionality Reduction)
+     - 每種任務類型都有特定的應用場景與需求
 
-- **機器學習 (Machine Learning)**  
-  *解釋：透過數據和經驗使機器自動改進的技術。*
+### 5. **科 (Order)**
+   - **生物分類法**：
+     - 科是目下的分類，進一步細分，如：
+       - 食肉目下的貓科
+       - 犬科
+   - **AI 比喻**：
+     - 科表示具體的技術或演算法，如：
+       - 深度學習技術 (Deep Learning Techniques)
+         - 卷積神經網路 (Convolutional Neural Networks, CNN)
+         - 循環神經網路 (Recurrent Neural Networks, RNN)
+         - 生成對抗網路 (Generative Adversarial Networks, GANs)
+         - 變分自動編碼器 (Variational Autoencoders, VAEs)
+       - 非深度學習技術 (Non-Deep Learning Techniques)
+         - 決策樹 (Decision Trees)
+         - 支持向量機 (Support Vector Machines, SVM)
+         - 隨機森林 (Random Forest)
+         - K-均值演算法 (K-Means Clustering)
+         - 主成分分析 (Principal Component Analysis, PCA)
+     - 這些技術或演算法用來實現特定的 AI 任務
 
-- **規則式 AI (Rule-based AI)**  
-  *解釋：基於預先定義的規則和邏輯進行決策的系統。*
+### 6. **屬 (Family)**
+   - **生物分類法**：
+     - 屬是科下的分類，進一步具體化，如：
+       - 貓科下的豹屬
+       - 貓屬
+   - **AI 比喻**：
+     - 屬表示同一技術框架中的不同架構或變體，如：
+       - CNN 屬
+         - ResNet
+         - AlexNet
+       - RNN 屬
+         - LSTM
+         - GRU
+       - 生成對抗網路屬 (GAN Family)
+         - StyleGAN
+         - BigGAN
+       - Transformer 屬
+         - BERT
+         - GPT
+       - 決策樹屬 (Decision Tree Family)
+         - XGBoost
+     - 這些架構或變體在各自的技術框架中有不同的應用
 
-- **演化計算 (Evolutionary Computation)**  
-  *解釋：模擬生物進化過程來解決問題的方法。*
-
-- **生成式 AI (Generative AI)**  
-  *解釋：利用機器學習模型生成新的數據，例如生成文本、圖像或聲音。*
-
-## 3. 綱 (Phylum)
-
-- **監督式學習 (Supervised Learning)**  
-  *解釋：使用有標籤的數據進行訓練，預測未知數據的結果。*
-
-- **非監督式學習 (Unsupervised Learning)**  
-  *解釋：使用無標籤的數據，從中發現隱藏的結構或模式。*
-
-- **強化學習 (Reinforcement Learning)**  
-  *解釋：透過與環境互動，根據獎勵和懲罰學習最佳行為策略。*
-
-## 4. 目 (Class)
-
-- **迴歸 (Regression)**  
-  *解釋：預測連續數值的模型。*
-
-- **分類 (Classification)**  
-  *解釋：將數據分配到預定類別或非預期類別的模型。*
-
-- **群集分析 (Clustering)**  
-  *解釋：將相似數據點群組在一起的模型。*
-
-- **降維 (Dimensionality Reduction)**  
-  *解釋：簡化數據結構，降低特徵數量的方法。*
-
-## 5. 科 (Order)
-
-- **深度學習 (Deep Learning)**  
-  *解釋：使用多層神經網路從大量數據中學習複雜模式。*
-
-- **決策樹 (Decision Trees)**  
-  *解釋：使用樹狀結構進行決策和預測的模型。*
-
-- **支持向量機 (Support Vector Machines, SVM)**  
-  *解釋：用於分類和迴歸分析的監督式學習模型。*
-
-- **K-均值演算法 (K-Means Clustering)**  
-  *解釋：一種常見的非監督式群集演算法。*
-
-- **生成對抗網路 (Generative Adversarial Networks, GANs)**  
-  *解釋：由兩個神經網路（生成器和鑑別器）相互競爭來生成新的數據，例如圖像或文本。*
-
-- **變分自動編碼器 (Variational Autoencoders, VAEs)**  
-  *解釋：生成式模型的一種，透過學習數據的潛在表示來生成新數據。*
-
-## 6. 屬 (Family)
-
-- **卷積神經網路 (Convolutional Neural Networks, CNN)**  
-  *解釋：特別適合處理圖像和視覺任務的深度學習模型。*
-
-- **循環神經網路 (Recurrent Neural Networks, RNN)**  
-  *解釋：善於處理序列數據，如語音和文本。*
-
-- **隨機森林 (Random Forest)**  
-  *解釋：通過多個決策樹組合進行預測，提高準確性並防止過擬合。*
-
-- **主成分分析 (Principal Component Analysis, PCA)**  
-  *解釋：一種常用的降維技術。*
-
-- **BERT、GPT (Transformer 架構)**  
-  *解釋：一種基於注意力機制的深度學習模型，擅長於自然語言處理任務。*
-
-## 7. 種 (Species)
-
-- **ResNet、AlexNet (CNN 的特定架構)**  
-  *解釋：不同的卷積神經網路架構，適用於各種圖像識別任務。*
-
-- **長短期記憶網路 (Long Short-Term Memory, LSTM) 和 閘控循環單元 (Gated Recurrent Unit, GRU)**  
-  *解釋：解決標準 RNN 的長期依賴問題，適用於語音識別和語言模型。*
-
-- **XGBoost (極端梯度提升演算法)**  
-  *解釋：一種高效的梯度提升決策樹演算法，廣泛應用於各種預測任務。*
-
-- **GPT-3、GPT-4 (生成式 AI)**  
-  *解釋：基於 Transformer 架構的生成式 AI 模型，用於生成文本。*
-
-- **StyleGAN、BigGAN (生成對抗網路)**  
-  *解釋：生成對抗網路的特定架構，特別適用於高品質圖像的生成。*
+### 7. **種 (Species)**
+   - **生物分類法**：
+     - 種是生物分類中最具體的層級，代表一個獨立的生物種，如：
+       - 豹屬中的獅子
+       - 貓屬中的家貓
+   - **AI 比喻**：
+     - 種代表最具體的模型或演算法實現，如：
+       - ResNet、AlexNet (CNN 的特定架構)
+       - LSTM 和 GRU (RNN 的特定變體)
+       - XGBoost (決策樹屬的具體演算法)
+       - GPT-3、GPT-4 (生成式 AI 的特定架構)
+       - StyleGAN、BigGAN (生成對抗網路的特定架構)
+     - 這些具體模型在不同的 AI 應用場景中發揮重要作用
